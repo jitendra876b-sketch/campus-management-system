@@ -1,0 +1,139 @@
+.admission-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.admission-container {
+    width: 100%;
+    max-width: 700px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.admission-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.admission-header h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+    color: #1f2937;
+}
+
+.admission-header p {
+    margin: 0;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.admission-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group:nth-child(3),
+.form-group:nth-child(4),
+.form-group:nth-child(5) {
+    grid-column: span 2;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+.admission-form button {
+    grid-column: span 2;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admission-form button:hover {
+    background: #1d4ed8;
+}
+
+.admission-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admission-error {
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 7px;
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.admission-success {
+    padding: 25px;
+    border-radius: 10px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+}
+
+.admission-success h2 {
+    margin-top: 0;
+    color: #047857;
+}
+
+.admission-success p {
+    margin: 12px 0;
+    color: #374151;
+}
+
+@media (max-width: 600px) {
+    .admission-container {
+        padding: 25px 20px;
+    }
+
+    .admission-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group:nth-child(3),
+    .form-group:nth-child(4),
+    .form-group:nth-child(5),
+    .admission-form button {
+        grid-column: span 1;
+    }
+}

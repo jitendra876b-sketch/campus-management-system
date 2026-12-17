@@ -1,0 +1,206 @@
+.attendance-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.attendance-title {
+    font-weight: 700 !important;
+    color: #1f2937;
+}
+
+.attendance-subtitle {
+    margin-top: 5px !important;
+    color: #6b7280;
+}
+
+.attendance-add-button {
+    background-color: #047857 !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+}
+
+.attendance-add-button:hover {
+    background-color: #065f46 !important;
+}
+
+/* ================= FILTERS ================= */
+
+.attendance-filter-card {
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+.attendance-filters {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.attendance-date-search {
+    min-width: 210px !important;
+}
+
+.attendance-search-button {
+    background-color: #047857 !important;
+    text-transform: none !important;
+}
+
+.attendance-search-button:hover {
+    background-color: #065f46 !important;
+}
+
+.attendance-status-filter {
+    min-width: 180px !important;
+}
+
+.attendance-reset-button {
+    color: #047857 !important;
+    border-color: #047857 !important;
+    text-transform: none !important;
+}
+
+.attendance-reset-button:hover {
+    border-color: #065f46 !important;
+    background-color: rgba(4, 120, 87, 0.05) !important;
+}
+
+/* ================= TABLE ================= */
+
+.attendance-table-card {
+    border-radius: 12px !important;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+.attendance-table-card .MuiTableHead-root {
+    background-color: #047857;
+}
+
+.attendance-table-card .MuiTableHead-root .MuiTableCell-root {
+    color: white;
+    font-weight: 700;
+    border-bottom: none;
+}
+
+.attendance-table-card .MuiTableBody-root .MuiTableRow-root:hover {
+    background-color: #f9fafb;
+}
+
+.attendance-table-card .MuiTableCell-root {
+    padding: 16px;
+}
+
+.attendance-status-present,
+.attendance-status-absent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 75px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.attendance-status-present {
+    color: #047857;
+    background-color: #d1fae5;
+}
+
+.attendance-status-absent {
+    color: #b91c1c;
+    background-color: #fee2e2;
+}
+
+.attendance-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+}
+
+/* ================= DIALOG ================= */
+
+.attendance-dialog-title {
+    position: relative;
+    font-weight: 700 !important;
+    color: #1f2937;
+}
+
+.attendance-dialog-close {
+    position: absolute !important;
+    right: 12px;
+    top: 8px;
+}
+
+.attendance-dialog-actions {
+    padding: 16px 24px !important;
+}
+
+.attendance-save-button {
+    background-color: #047857 !important;
+    text-transform: none !important;
+}
+
+.attendance-save-button:hover {
+    background-color: #065f46 !important;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .attendance-page {
+        padding: 16px;
+    }
+
+    .attendance-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .attendance-add-button {
+        width: 100%;
+    }
+
+    .attendance-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .attendance-date-search,
+    .attendance-status-filter {
+        width: 100%;
+        min-width: 100% !important;
+    }
+
+    .attendance-search-button,
+    .attendance-reset-button {
+        width: 100%;
+    }
+
+    .attendance-table-card {
+        overflow-x: auto;
+    }
+
+    .attendance-title {
+        font-size: 28px !important;
+    }
+}

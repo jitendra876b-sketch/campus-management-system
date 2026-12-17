@@ -1,0 +1,152 @@
+.marks-page {
+    width: 100%;
+}
+
+/* Header */
+
+.marks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 20px;
+}
+
+.marks-title {
+    font-weight: 700 !important;
+    color: #1f2937;
+}
+
+.marks-subtitle {
+    color: #6b7280;
+    margin-top: 5px !important;
+}
+
+.add-marks-button {
+    background-color: #047857 !important;
+    text-transform: none !important;
+    padding: 10px 18px !important;
+}
+
+/* Form */
+
+.marks-form {
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb;
+}
+
+.form-title {
+    font-weight: 600 !important;
+    margin-bottom: 20px !important;
+    color: #1f2937;
+}
+
+.marks-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.marks-form-actions {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.save-marks-button {
+    background-color: #047857 !important;
+}
+
+/* Search */
+
+.marks-search-box {
+    padding: 18px;
+    margin-bottom: 24px;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Table */
+
+.marks-table-container {
+    overflow-x: auto;
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb;
+}
+
+.marks-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.marks-table th {
+    text-align: left;
+    padding: 15px;
+    background-color: #f9fafb;
+    color: #374151;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+.marks-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #4b5563;
+    white-space: nowrap;
+}
+
+.marks-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.no-data {
+    text-align: center;
+    padding: 35px !important;
+    color: #9ca3af !important;
+}
+
+.marks-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 250px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .marks-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .marks-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .marks-form-actions {
+        grid-column: span 1;
+    }
+
+    .marks-search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .marks-search-box button {
+        width: 100%;
+    }
+
+    .add-marks-button {
+        width: 100%;
+    }
+}

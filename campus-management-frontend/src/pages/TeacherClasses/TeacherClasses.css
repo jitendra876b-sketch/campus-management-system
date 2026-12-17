@@ -1,0 +1,124 @@
+.teacher-classes-page {
+    padding: 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* ================= HEADER ================= */
+
+.teacher-classes-header {
+    margin-bottom: 28px;
+}
+
+.teacher-back-button {
+    margin-bottom: 12px !important;
+    text-transform: none !important;
+}
+
+.teacher-classes-title {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    margin-bottom: 6px !important;
+}
+
+.teacher-classes-subtitle {
+    color: #6b7280;
+    font-size: 15px !important;
+}
+
+
+/* ================= GRID ================= */
+
+.teacher-classes-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+
+/* ================= CARD ================= */
+
+.teacher-class-card {
+    border-radius: 14px !important;
+    border: 1px solid #e5e7eb;
+    box-shadow: none !important;
+}
+
+.teacher-class-card:hover {
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+}
+
+
+/* ================= ICON ================= */
+
+.teacher-class-icon-box {
+    margin-bottom: 16px;
+}
+
+.teacher-class-icon {
+    font-size: 40px !important;
+}
+
+
+/* ================= COURSE ================= */
+
+.teacher-class-course {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    margin-bottom: 20px !important;
+}
+
+
+/* ================= DETAILS ================= */
+
+.teacher-class-detail {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.teacher-detail-icon {
+    font-size: 25px !important;
+}
+
+.teacher-detail-label {
+    font-size: 12px !important;
+    color: #6b7280;
+}
+
+.teacher-detail-value {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+
+/* ================= BUTTON ================= */
+
+.teacher-view-students-button {
+    margin-top: 12px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .teacher-classes-page {
+        padding: 16px;
+    }
+
+    .teacher-classes-title {
+        font-size: 25px !important;
+    }
+
+    .teacher-classes-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
